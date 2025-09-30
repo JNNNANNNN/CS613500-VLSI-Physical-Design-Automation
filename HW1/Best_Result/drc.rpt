@@ -1,0 +1,32 @@
+#-check_same_via_cell true               # bool, default=false, user setting
+ *** Starting Verify DRC (MEM: 3923.0) ***
+
+  VERIFY DRC ...... Starting Verification
+  VERIFY DRC ...... Initializing
+  VERIFY DRC ...... Deleting Existing Violations
+  VERIFY DRC ...... Creating Sub-Areas
+  VERIFY DRC ...... Using new threading
+ VERIFY DRC ...... Sub-Area: {110.592 110.592 165.888 165.888} 11 of 16  Thread : 4
+ VERIFY DRC ...... Sub-Area: {0.000 0.000 55.296 55.296} 1 of 16  Thread : 1
+ VERIFY DRC ...... Sub-Area: {110.592 0.000 165.888 55.296} 3 of 16  Thread : 0
+ VERIFY DRC ...... Sub-Area: {0.000 110.592 55.296 165.888} 9 of 16  Thread : 7
+ VERIFY DRC ...... Sub-Area: {165.888 110.592 217.296 165.888} 12 of 16  Thread : 4
+ VERIFY DRC ...... Sub-Area: {165.888 0.000 217.296 55.296} 4 of 16  Thread : 1
+ VERIFY DRC ...... Sub-Area: {55.296 0.000 110.592 55.296} 2 of 16  Thread : 0
+ VERIFY DRC ...... Sub-Area: {55.296 110.592 110.592 165.888} 10 of 16  Thread : 7
+ VERIFY DRC ...... Sub-Area: {165.888 165.888 217.296 216.864} 16 of 16  Thread : 4
+ VERIFY DRC ...... Sub-Area: {165.888 55.296 217.296 110.592} 8 of 16  Thread : 1
+ VERIFY DRC ...... Sub-Area: {0.000 165.888 55.296 216.864} 13 of 16  Thread : 0
+ VERIFY DRC ...... Sub-Area: {0.000 55.296 55.296 110.592} 5 of 16  Thread : 7
+ VERIFY DRC ...... Sub-Area: {110.592 165.888 165.888 216.864} 15 of 16  Thread : 4
+ VERIFY DRC ...... Sub-Area: {110.592 55.296 165.888 110.592} 7 of 16  Thread : 1
+ VERIFY DRC ...... Thread : 7 finished.
+ VERIFY DRC ...... Sub-Area: {55.296 165.888 110.592 216.864} 14 of 16  Thread : 4
+ VERIFY DRC ...... Thread : 4 finished.
+ VERIFY DRC ...... Sub-Area: {55.296 55.296 110.592 110.592} 6 of 16  Thread : 1
+ VERIFY DRC ...... Thread : 1 finished.
+
+  Verification Complete : 0 Viols.
+
+ *** End Verify DRC (CPU: 0:00:33.5  ELAPSED TIME: 11.00  MEM: 964.1M) ***
+
